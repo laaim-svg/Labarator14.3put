@@ -1,0 +1,17 @@
+A B
+A V
+A D
+B G
+V G
+V E
+D V
+D J
+G I
+E G
+E I
+E L
+E K
+E J
+I L
+K L
+J K 
